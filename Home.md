@@ -9,12 +9,19 @@
 * remove max-height on mobile top-nav, but still allow scrolling
 * sitemap/robots generator
   * full-site/multi-section navigable menus
-* user registration
-  * ajax username/email already taken
-  * email confirmation
-  * mark private profile on signup
-  * optional username. default email as username
-  * merge LDAP users into Users table sans conflict
+* users
+  * registration
+    * ajax username/email already taken
+    * email confirmation
+    * mark private profile on signup
+    * optional username. default email as username
+    * merge LDAP users into Users table sans conflict
+  * edit profile
+  * profile pictures
+  * create/manage user groups with privacy settings
+  * wall posts
+  * private messaging system
+* forum reply-to-message hierarchy
 * chartist implementation
 * object scaffolding
 * skinnable css/themes
