@@ -1,7 +1,20 @@
-## feature requests
-* mysqli
-* sql server
-* custom db functions wrapping dbms functions
-
 ## fix
 * Server alias path can't have a folder with the same name as one in server root path to files. [details](https://github.com/jeff-puckett/WebSite#bug_alias)
+* remove deprecated mysql functions (Forum & Tables sections)
+* clunky side-nav on some device widths. probably need better bootstrap template
+
+## feature requests
+* support for microsoft sql server, postgres, & DB2
+  * custom db functions wrapping dbms functions
+* remove max-height on mobile top-nav, but still allow scrolling
+* sitemap/robots generator
+  * full-site/multi-section navigable menus
+* user registration
+  * ajax username/email already taken
+  * email confirmation
+  * mark private profile on signup
+  * optional username. default email as username
+  * merge LDAP users into Users table sans conflict
+* chartist implementation
+* object scaffolding
+* skinnable css/themes
