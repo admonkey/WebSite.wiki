@@ -21,7 +21,10 @@
   * create/manage user groups with privacy settings
   * wall posts
   * private messaging system
-* forum reply-to-message hierarchy
+* forum 
+  * reply-to-message hierarchy
+  * pagination
+  * up/down vote
 * chartist implementation
 * object scaffolding
 * skinnable css/themes
