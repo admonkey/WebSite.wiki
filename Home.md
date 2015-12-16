@@ -25,6 +25,8 @@
   * reply-to-message hierarchy
   * pagination
   * up/down vote
+  * audit edit history
+  * remove message pages from ajax for bookmark-able URLs with anchors to individual messages
 * chartist implementation
 * object scaffolding
 * skinnable css/themes
