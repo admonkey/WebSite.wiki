@@ -2,6 +2,8 @@
 * Server alias path can't have a folder with the same name as one in server root path to files. [details](https://github.com/jeff-puckett/WebSite#bug_alias)
 * remove deprecated mysql functions (Forum & Tables sections)
 * clunky side-nav on some device widths. probably need better bootstrap template
+* check login brute-force
+* check user_id or admin on ajax message update
 
 ## feature requests
 * support for microsoft sql server, postgres, & DB2
