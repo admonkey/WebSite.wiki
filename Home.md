@@ -4,6 +4,7 @@
 * clunky side-nav on some device widths. probably need better bootstrap template
 * check login brute-force
 * check user_id or admin on ajax message update
+* no indexes in virtual host
 
 ## feature requests
 * support for microsoft sql server, postgres, & DB2
