@@ -7,6 +7,7 @@
 * no indexes in virtual host
 
 ## feature requests
+* enable CDNs
 * support for microsoft sql server, postgres, & DB2
   * custom db functions wrapping dbms functions
 * remove max-height on mobile top-nav, but still allow scrolling
